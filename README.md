@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/BN-Nasser/stride-releases/main/docs/icon.png" width="112" alt="Stride icon">
+<img src="https://raw.githubusercontent.com/BN-Nasser/stride-releases/main/docs/icon.svg" width="112" alt="Stride icon">
 
 # Stride
 
