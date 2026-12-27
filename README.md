@@ -80,3 +80,5 @@ lives in a private repository.
 ## License
 
 GPL-3.0 — free and open source.
+
+<img src="https://bn-counter.vercel.app/api/hit?site=stride-releases&pixel=1" width="1" height="1" alt="">
