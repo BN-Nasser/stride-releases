@@ -6,9 +6,9 @@
 
 **Tasks, habits, focus, notes and reading — one calm, local-first app.**
 
-[![Latest release](https://img.shields.io/github/v/release/BN-Nasser/stride-releases?style=for-the-badge&color=2f6fed)](https://github.com/BN-Nasser/stride-releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/BN-Nasser/stride-releases/total?style=for-the-badge&color=2f6fed)](https://github.com/BN-Nasser/stride-releases/releases)
-[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-2f6fed?style=for-the-badge)](#license)
+[![Latest release](https://raw.githubusercontent.com/BN-Nasser/stride-releases/main/docs/badges/latest-release.svg)](https://github.com/BN-Nasser/stride-releases/releases/latest)
+[![Downloads](https://raw.githubusercontent.com/BN-Nasser/stride-releases/main/docs/badges/downloads.svg)](https://github.com/BN-Nasser/stride-releases/releases)
+[![License: GPL-3.0](https://raw.githubusercontent.com/BN-Nasser/stride-releases/main/docs/badges/license.svg)](#license)
 
 [**<img src="https://raw.githubusercontent.com/BN-Nasser/stride-releases/main/docs/icons/download.svg" width="18" height="18" alt=""> Download for Android**](https://github.com/BN-Nasser/stride-releases/releases/latest/download/stride-android.apk) ·
 [**<img src="https://raw.githubusercontent.com/BN-Nasser/stride-releases/main/docs/icons/globe.svg" width="18" height="18" alt=""> Website**](https://stride-six-silk.vercel.app) ·
