@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/icon.png" width="112" alt="Stride icon">
+<img src="https://raw.githubusercontent.com/BN-Nasser/stride-releases/main/docs/icon.png" width="112" alt="Stride icon">
 
 # Stride
 
@@ -22,20 +22,20 @@
 
 | Today | Tasks |
 |---|---|
-| ![Today](docs/screenshots/today.png) | ![Tasks](docs/screenshots/tasks.png) |
+| ![Today](https://raw.githubusercontent.com/BN-Nasser/stride-releases/main/docs/screenshots/today.png) | ![Tasks](https://raw.githubusercontent.com/BN-Nasser/stride-releases/main/docs/screenshots/tasks.png) |
 
 | Habits | Reading |
 |---|---|
-| ![Habits](docs/screenshots/habits.png) | ![Reading](docs/screenshots/reading.png) |
+| ![Habits](https://raw.githubusercontent.com/BN-Nasser/stride-releases/main/docs/screenshots/habits.png) | ![Reading](https://raw.githubusercontent.com/BN-Nasser/stride-releases/main/docs/screenshots/reading.png) |
 
 | Tracks & stages | Mobile |
 |---|---|
-| ![Tracks](docs/screenshots/tracks-stages.png) | <img src="docs/screenshots/mobile-today.png" width="260" alt="Stride on mobile"> |
+| ![Tracks](https://raw.githubusercontent.com/BN-Nasser/stride-releases/main/docs/screenshots/tracks-stages.png) | <img src="https://raw.githubusercontent.com/BN-Nasser/stride-releases/main/docs/screenshots/mobile-today.png" width="260" alt="Stride on mobile"> |
 
 <div align="center">
-<img src="docs/screenshots/mobile-tasks.png" width="240" alt="Tasks on mobile">
-<img src="docs/screenshots/mobile-reading.png" width="240" alt="Reading on mobile">
-<img src="docs/screenshots/mobile-note.png" width="240" alt="Notes on mobile">
+<img src="https://raw.githubusercontent.com/BN-Nasser/stride-releases/main/docs/screenshots/mobile-tasks.png" width="240" alt="Tasks on mobile">
+<img src="https://raw.githubusercontent.com/BN-Nasser/stride-releases/main/docs/screenshots/mobile-reading.png" width="240" alt="Reading on mobile">
+<img src="https://raw.githubusercontent.com/BN-Nasser/stride-releases/main/docs/screenshots/mobile-note.png" width="240" alt="Notes on mobile">
 </div>
 
 ## Download
